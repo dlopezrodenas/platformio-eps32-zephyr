@@ -1,0 +1,15 @@
+*.zip
+*.7z
+*.tar.xz
+*.pyc
+__pycache__/
+.pio/
+.cache/
+downloads/
+artifacts/
+evidence/
+tool-zephyr-sdk/
+framework-zephyr/
+.zephyr-installer-backups/
+.zephyr-installer-receipt.json
+

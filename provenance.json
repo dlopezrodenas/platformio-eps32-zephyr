@@ -1,0 +1,51 @@
+{
+  "zephyr": {
+    "version": "4.4.1",
+    "commit": "1f6485eca25431b5ff27ce9a754218c9e559bbbb"
+  },
+  "zephyrSdk": {
+    "version": "1.0.1",
+    "host": "windows-x86_64",
+    "artifacts": [
+      {
+        "name": "zephyr-sdk-1.0.1_windows-x86_64_minimal.7z",
+        "sha256": "17a557e7c6cea5e5c589508fe45a3f26aca4fa2c6153fe3e7b03aeb4b93fea4b"
+      },
+      {
+        "name": "toolchain_gnu_windows-x86_64_xtensa-espressif_esp32_zephyr-elf.7z",
+        "sha256": "53324eb84525498574689e3e30a99d2d3ca37a34bfd323786312f7133ad4d5ef"
+      },
+      {
+        "name": "toolchain_gnu_windows-x86_64_xtensa-espressif_esp32s2_zephyr-elf.7z",
+        "sha256": "23d826be2071232169a37592a3545ca84569e1c4dde210735fa9087f6ff43713"
+      },
+      {
+        "name": "toolchain_gnu_windows-x86_64_xtensa-espressif_esp32s3_zephyr-elf.7z",
+        "sha256": "a3af742531382e94a378cb3d5f36c11150f54832037ab399ff765c830d5a5901"
+      },
+      {
+        "name": "toolchain_gnu_windows-x86_64_riscv64-zephyr-elf.7z",
+        "sha256": "8d816b4452c4e6e08630f7e9837a6cca7d80ec88584e26997f63a4442831003a"
+      }
+    ]
+  },
+  "qemuEspressif": {
+    "version": "9.2.2+20260417",
+    "release": "esp-develop-9.2.2-20260417",
+    "host": "windows-x86_64",
+    "artifacts": [
+      {
+        "name": "qemu-xtensa-softmmu-esp_develop_9.2.2_20260417-x86_64-w64-mingw32.tar.xz",
+        "sha256": "3c483d77f5350a568df1faf4d8dbc82c95d6bc2b826d0d4be910485e0a68ca2a"
+      },
+      {
+        "name": "qemu-riscv32-softmmu-esp_develop_9.2.2_20260417-x86_64-w64-mingw32.tar.xz",
+        "sha256": "697aa4800a1f52be0b1693b30e22a684f7ea93c46c489e619384cae7b0e9b87b"
+      }
+    ]
+  },
+  "halEspressif": {
+    "repository": "https://github.com/zephyrproject-rtos/hal_espressif.git",
+    "commit": "19f979cfe66bcab09abe3b0b3aa419a664c1606c"
+  }
+}
